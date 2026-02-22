@@ -1,0 +1,34 @@
+{
+  "name": "io.github.klyph-io/pii-redactor",
+  "display_name": "PII Redactor",
+  "description": "Redact personally identifiable information (PII) from text — emails, phone numbers, credit cards, SSNs, IBANs, IP addresses, and crypto wallets.",
+  "repository": {
+    "url": "https://github.com/klyph-io/pii-redactor-mcp",
+    "source": "github"
+  },
+  "version_detail": {
+    "version": "1.0.0",
+    "release_date": "2026-02-22",
+    "is_latest": true
+  },
+  "packages": [
+    {
+      "registry_name": "npm",
+      "name": "pii-redactor-mcp",
+      "version": "1.0.0"
+    }
+  ],
+  "remotes": [],
+  "tools": [
+    {
+      "name": "sanitize_text",
+      "description": "Redact PII from text. Detects emails, phone numbers, credit cards, SSNs, IBANs, IP addresses, and crypto wallets."
+    },
+    {
+      "name": "health_check",
+      "description": "Check if the PII Redactor API is available and responding."
+    }
+  ],
+  "prompts": [],
+  "resources": []
+}

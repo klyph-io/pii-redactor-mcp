@@ -1,0 +1,42 @@
+{
+  "name": "pii-redactor-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for PII Redactor — redact personally identifiable information via AI assistants",
+  "type": "module",
+  "bin": {
+    "pii-redactor-mcp": "./build/index.js"
+  },
+  "main": "./build/index.js",
+  "scripts": {
+    "build": "tsc && chmod 755 build/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepare": "tsc"
+  },
+  "files": [
+    "build"
+  ],
+  "keywords": [
+    "mcp",
+    "pii",
+    "redaction",
+    "privacy",
+    "model-context-protocol",
+    "claude",
+    "ai"
+  ],
+  "author": "Klyph",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

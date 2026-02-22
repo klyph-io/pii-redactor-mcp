@@ -4,7 +4,7 @@
 
 An MCP (Model Context Protocol) server that provides PII (Personally Identifiable Information) redaction capabilities to AI assistants like Claude Desktop, Cursor, and Windsurf.
 
-Powered by the [PII Redactor API](https://rapidapi.com/AuxonIntl/api/pii-redactor1) on RapidAPI.
+Powered by the [PII Redactor API](https://rapidapi.com/klyph-klyph-default/api/pii-redactor1) on RapidAPI.
 
 ## Features
 
@@ -15,7 +15,7 @@ Powered by the [PII Redactor API](https://rapidapi.com/AuxonIntl/api/pii-redacto
 
 ### 1. Get an API Key
 
-Sign up at [RapidAPI](https://rapidapi.com/AuxonIntl/api/pii-redactor1) and subscribe to the PII Redactor API.
+Sign up at [RapidAPI](https://rapidapi.com/klyph-klyph-default/api/pii-redactor1) and subscribe to the PII Redactor API.
 
 ### 2. Configure Your AI Assistant
 
@@ -101,7 +101,7 @@ Check API availability. No parameters.
 
 | Environment Variable | Required | Description |
 |---------------------|----------|-------------|
-| `PII_REDACTOR_API_KEY` | Yes | Your RapidAPI key from [PII Redactor](https://rapidapi.com/AuxonIntl/api/pii-redactor1) |
+| `PII_REDACTOR_API_KEY` | Yes | Your RapidAPI key from [PII Redactor](https://rapidapi.com/klyph-klyph-default/api/pii-redactor1) |
 
 ## Development
 

@@ -41,7 +41,7 @@ function getApiKey(): string {
   if (!key) {
     throw new Error(
       "PII_REDACTOR_API_KEY environment variable is required. " +
-        "Get your key at https://rapidapi.com/AuxonIntl/api/pii-redactor1"
+        "Get your key at https://rapidapi.com/klyph-klyph-default/api/pii-redactor1"
     );
   }
   return key;
@@ -117,7 +117,7 @@ export function createServer(): McpServer {
             content: [
               {
                 type: "text" as const,
-                text: "Authentication failed. Please check your PII_REDACTOR_API_KEY. Get a key at https://rapidapi.com/AuxonIntl/api/pii-redactor1",
+                text: "Authentication failed. Please check your PII_REDACTOR_API_KEY. Get a key at https://rapidapi.com/klyph-klyph-default/api/pii-redactor1",
               },
             ],
             isError: true,
@@ -128,7 +128,7 @@ export function createServer(): McpServer {
             content: [
               {
                 type: "text" as const,
-                text: "Rate limit exceeded. Please wait a moment and try again, or upgrade your plan at https://rapidapi.com/AuxonIntl/api/pii-redactor1",
+                text: "Rate limit exceeded. Please wait a moment and try again, or upgrade your plan at https://rapidapi.com/klyph-klyph-default/api/pii-redactor1",
               },
             ],
             isError: true,

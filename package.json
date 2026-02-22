@@ -4,7 +4,7 @@
   "description": "MCP server for PII Redactor — redact personally identifiable information via AI assistants",
   "type": "module",
   "bin": {
-    "pii-redactor-mcp": "./build/index.js"
+    "pii-redactor-mcp": "build/index.js"
   },
   "main": "./build/index.js",
   "scripts": {
